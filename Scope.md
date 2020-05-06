@@ -35,7 +35,7 @@ To be done:
      - [ ] [Delete API](https://github.com/artipie/files-adapter/issues/15)
    - [ ] [Gem](https://github.com/artipie/gem-adapter/issues/3)
      - [ ] Metadata indexer
-     - [ ] Download API
+     - [x] Download API
      - [ ] Upload API
    - [ ] NuGet
      - [x] Download API
