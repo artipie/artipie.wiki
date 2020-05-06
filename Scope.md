@@ -43,6 +43,8 @@ To be done:
    - [ ] PHP-composer
      - [ ] Download API
      - [ ] Upload API
+  - [ ] PyPi
+  - [ ] Helm
   - [ ] Artipie server
     - [x] Repositories configuration parsing
     - [x] Docker packaging
