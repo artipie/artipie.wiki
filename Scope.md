@@ -1,0 +1,75 @@
+# WBS
+
+To be done:
+ - [ ] Repositories
+   - [ ] Maven
+     - [x] Metadata generator
+     - [x] Download API
+     - [ ] Delete API
+     - [ ] Publish API
+     - [ ] Snapshots
+   - [ ] RPM
+     - [x] Metadata generator
+     - [x] CLI tool
+     - [x] Download API
+     - [ ] Upload API
+     - [ ] Delete API
+   - [ ] NPM
+     - [x] Metadata generator
+     - [ ] Download API
+     - [ ] Publish API
+     - [ ] Delete API
+   - [ ] Docker
+     - [x] Manifest resolution
+     - [x] PULL API
+     - [ ] PUSH API
+   - [ ] NPM-proxy
+     - [x] Download API
+     - [ ] Caching
+   - [ ] Go-proxy
+     - [x] Download API
+     - [ ] Upload API
+   - [ ] Files
+     - [x] Download API
+     - [x] Upload API
+     - [ ] [Delete API](https://github.com/artipie/files-adapter/issues/15)
+   - [ ] [Gem](https://github.com/artipie/gem-adapter/issues/3)
+     - [ ] Metadata indexer
+     - [ ] Download API
+     - [ ] Upload API
+   - [ ] NuGet
+     - [x] Download API
+     - [ ] Upload API
+   - [ ] PHP-composer
+     - [ ] Download API
+     - [ ] Upload API
+  - [ ] Artipie server
+    - [x] Repositories configuration parsing
+    - [x] Docker packaging
+    - [ ] Clustering support
+  - [ ] Storage
+    - [x] File storage
+    - [x] In memory storage
+    - [ ] S3 buckets
+    - [ ] Huawei cloud buckets
+    - [ ] Transactional and atomic operations
+  - [ ] Dashboard
+    - [ ] List repositories
+    - [ ] Show repository configuration
+  - [ ] Authentication & authorization
+    - [x] HTTP basic authentication
+    - [x] Base authentication and authorization support for HTTP
+    - [ ] Repository support
+      - [x] Files
+      - [x] NPM
+      - [ ] RPM
+      - [ ] Maven
+      - [ ] Docker
+      - [ ] NPM-proxy
+      - [ ] NuGet
+      - [ ] PHP
+      - [ ] Gem
+      - [ ] Go-proxy
+    - [x] Identity provider
+    - [x] Base authorization support for repositories
+  - [ ] Central application
