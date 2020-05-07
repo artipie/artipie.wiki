@@ -3,16 +3,17 @@
 To be done:
  - [ ] Repositories
    - [ ] Maven
-     - [x] Metadata generator
-     - [x] Download API
+     - [x] [Metadata generator](https://github.com/artipie/maven-adapter/issues/54)
+     - [x] [Download API](https://github.com/artipie/maven-adapter/issues/64)
+     - [x] [Authentication](https://github.com/artipie/maven-adapter/issues/79)
      - [ ] Delete API
-     - [ ] Publish API
-     - [ ] Snapshots
+     - [ ] [Publish API](https://github.com/artipie/maven-adapter/issues/64)
+     - [ ] [Snapshots](https://github.com/artipie/maven-adapter/issues/81)
    - [ ] RPM
      - [x] Metadata generator
-     - [x] CLI tool
-     - [x] Download API
-     - [ ] Upload API
+     - [x] [CLI tool](https://github.com/artipie/rpm-adapter/issues/68)
+     - [x] [Download API](https://github.com/artipie/rpm-adapter/issues/121)
+     - [ ] [Upload API](https://github.com/artipie/rpm-adapter/issues/162)
      - [ ] Delete API
    - [ ] NPM
      - [x] Metadata generator
@@ -65,7 +66,7 @@ To be done:
       - [x] Files
       - [x] NPM
       - [ ] RPM
-      - [ ] Maven
+      - [x] Maven
       - [ ] Docker
       - [ ] NPM-proxy
       - [ ] NuGet
