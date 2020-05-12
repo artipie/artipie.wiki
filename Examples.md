@@ -13,6 +13,52 @@ repo:
 
 Start Artipie server with this file. Now you can send HTTP PUT requests to `<hostname>/myrepo/<filename>` to upload binary file, e.g. `PUT localhost/myrepo/libsqlite3.so HTTP/1.1`, and `GET localhost/myrep/libsqlite3.so HTTP/1.1` to download it.
 
+## Configure maven repository
+
+Create configuration file for Artipie:
+```yaml
+repo:
+  type: maven
+  storage:
+    type: fs
+    path: /var/artipie/maven
+```
+and start Artipie server.
+
+To publish add `distributionManagement` in your `pom.xml` (replace `localhost` with actual Artipie server address):
+```xml
+  <distributionManagement>
+    <snapshotRepository>
+      <id>artipie</id>
+      <url>http://localhost/maven</url>
+    </snapshotRepository>
+    <repository>
+      <id>artipie</id>
+      <url>http://localhost/maven</url>
+    </repository>
+  </distributionManagement>
+```
+Then run `mvn deploy` from Maven project directory.
+
+Then you'll be able to install from this repository. Add `repository` and `pluginRepository` to your `pom.xml` (alternatively configure it via `settings.xml`: https://maven.apache.org/guides/mini/guide-multiple-repositories.html):
+```xml
+  <pluginRepositories>
+    <pluginRepository>
+      <id>artipie</id>
+      <name>artipie plugins</name>
+      <url>http://localhost/maven</url>
+    </pluginRepository>
+  </pluginRepositories>
+  <repositories>
+    <repository>
+      <id>artipie</id>
+      <name>artipie builds</name>
+      <url>http://localhost/maven</url>
+    </repository>
+  </repositories>
+```
+and build your project: `mvn install` (or `mvn install -U` to force download dependencies).
+
 ## Host RPM repository
 
 Create new directory /var/artipie, directory for configuration files /var/artipie/repo and directory for RPM repository /var/artipie/centos. Put repository config file to /var/artipie/repo/centos.yaml:
