@@ -89,3 +89,23 @@ or set it as a default repository:
 ```bash
 npm set registry http://localhost:8080/npm-proxy
 ```
+
+## Local Go registry
+Create Go modules repository configuration file in `go-local.yaml`:
+```yaml
+repo:
+  type: go
+  storage:
+    type: fs
+    path: /tmp/artipie/data/go
+  permissions:  
+    admin:
+      - \*
+    \*:
+      - download
+```
+
+To use it for installing packages add it to `GOPROXY` environment variable:
+```bash
+export GOPROXY="http://localhost:8080/go,https://proxy.golang.org,direct"
+```
