@@ -7,7 +7,7 @@ To be done:
      - [x] [Download API](https://github.com/artipie/maven-adapter/issues/64)
      - [x] [Authentication](https://github.com/artipie/maven-adapter/issues/79)
      - [ ] Delete API
-     - [ ] [Publish API](https://github.com/artipie/maven-adapter/issues/64)
+     - [x] [Publish API](https://github.com/artipie/maven-adapter/issues/64)
      - [ ] [Snapshots](https://github.com/artipie/maven-adapter/issues/81)
    - [ ] RPM
      - [x] Metadata generator
@@ -26,7 +26,7 @@ To be done:
      - [ ] PUSH API
    - [ ] NPM-proxy
      - [x] Download API
-     - [ ] Caching
+     - [x] Caching
    - [ ] Go-proxy
      - [x] Download API
      - [ ] Upload API
@@ -53,7 +53,7 @@ To be done:
   - [ ] Storage
     - [x] File storage
     - [x] In memory storage
-    - [ ] S3 buckets
+    - [x] S3 buckets
     - [ ] Huawei cloud buckets
     - [ ] Transactional and atomic operations
   - [ ] Dashboard
