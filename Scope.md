@@ -17,8 +17,8 @@ To be done:
      - [ ] Delete API
    - [ ] NPM
      - [x] Metadata generator
-     - [ ] Download API
-     - [ ] Publish API
+     - [x] Download API
+     - [x] Publish API
      - [ ] Delete API
    - [ ] Docker
      - [x] Manifest resolution
@@ -35,12 +35,12 @@ To be done:
      - [x] Upload API
      - [ ] [Delete API](https://github.com/artipie/files-adapter/issues/15)
    - [ ] [Gem](https://github.com/artipie/gem-adapter/issues/3)
-     - [ ] Metadata indexer
+     - [x] Metadata indexer
      - [x] Download API
      - [ ] Upload API
    - [ ] NuGet
      - [x] Download API
-     - [ ] Upload API
+     - [x] Upload API
    - [ ] PHP-composer
      - [ ] Download API
      - [ ] Upload API
@@ -54,7 +54,7 @@ To be done:
     - [x] File storage
     - [x] In memory storage
     - [x] S3 buckets
-    - [ ] Huawei cloud buckets
+    - [x] Huawei cloud buckets
     - [ ] Transactional and atomic operations
   - [ ] Dashboard
     - [ ] List repositories
@@ -68,11 +68,11 @@ To be done:
       - [ ] RPM
       - [x] Maven
       - [ ] Docker
-      - [ ] NPM-proxy
+      - [X] NPM-proxy
       - [ ] NuGet
       - [ ] PHP
       - [ ] Gem
       - [ ] Go-proxy
     - [x] Identity provider
     - [x] Base authorization support for repositories
-  - [ ] Central application
+  - [x] Central application
