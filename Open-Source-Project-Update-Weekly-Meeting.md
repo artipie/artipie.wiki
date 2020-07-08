@@ -5,7 +5,7 @@ Zoom Meeting ID: 626 620 058
 Time: Every Friday 9 - 10 UTC+03:00 Time
 
 Agenda for 7/10/2020 9AM meeting:
-1. Kirill will demo how to use central.artipie.com
+1. Kirill will demo how to use central.artipie.com and explain the deployment in https://github.com/artipie/central/blob/master/docker-compose.yml 
 > * Upload/download the java Maven project
 > * Create a new user and reset password for an existing user 
 > * Check the logs of central site if errors happens
