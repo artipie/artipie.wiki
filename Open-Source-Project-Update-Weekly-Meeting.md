@@ -3,3 +3,12 @@ Everyweek, the owners of Artipie will host the weekly meeting using Zoom.  Anyon
 Here is the meeting information: 
 Zoom Meeting ID: 626 620 058
 Time: Every Friday 9 - 10 UTC+03:00 Time
+
+Agenda for 7/10/2020 9AM meeting:
+1. Kirill will demo how to use central.artipie.com
+> * Upload/download the java Maven project
+> * Reset password 
+> * Check the logs of central site if errors happens
+> * Create another repo for Golang or just any binary 
+2. After setting up a local container of Artipie in the mac, how can we do the tasks above?  
+3. Discuss the deployment strategy for Artipie how to scale out.  
