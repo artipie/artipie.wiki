@@ -13,3 +13,6 @@ Agenda for 7/10/2020 9AM meeting:
 2. After setting up a local container of Artipie in the mac, how can we do the tasks above?  
 3. Discuss the deployment strategy for Artipie how to scale out.  
 > * How can we add the second container of Artipie to form a cluster, in order to support high availability and high scalability?  Kubernetes orchestration is always a good way here. 
+
+Future topics: 
+1. How does Java reactivex programming model work for Artipie? 
