@@ -7,7 +7,7 @@ Time: Every Friday 9 - 10 UTC+03:00 Time
 Agenda for 7/10/2020 9AM meeting:
 1. Kirill will demo how to use central.artipie.com
 > * Upload/download the java Maven project
-> * Reset password 
+> * Create a new user and reset password for an existing user 
 > * Check the logs of central site if errors happens
 > * Create another repo for Golang or just any binary 
 2. After setting up a local container of Artipie in the mac, how can we do the tasks above?  
