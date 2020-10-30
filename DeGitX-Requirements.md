@@ -15,13 +15,19 @@ However the limited number of requests in each gitaly does not necessarily mean 
 The new version of gitaly proposed a new design for a service which claims to provide strong consistency, but in fact it doesn’t provide linear-ability of commands in the system. GitLab requires a licensing fee for HA features and customer support. The license can be revoked in certain conditions. 
 
 # Functional Requirements	
-* gRPC interfaces of gitaly version 1.27.1
-**The new DeGitX is expected to be compatible with the gitaly version 1.27.1. The Git Management system currently built on GitLab v11.9.9 can switch from gitaly v1.27.1 to DeGitX seamlessly.  
-**DeGitX should not change the fact that Gitlab (frontend) keeps routing information of git repositories in a database.  DeGitX may have its own metadata of git repositories but it is different with Gitlab’s. 
-
-*Storage replication for a specific git repository
+##  gRPC interfaces of gitaly version 1.27.1
+The new DeGitX is expected to be compatible with the gitaly version 1.27.1. The Git Management system currently built on GitLab v11.9.9 can switch from gitaly v1.27.1 to DeGitX seamlessly.  DeGitX should not change the fact that Gitlab (frontend) keeps routing information of git repositories in a database.  DeGitX may have its own metadata of git repositories but it is different with Gitlab’s. 
+##  Storage replication for a specific git repository
 Because of the bottleneck of disk IOPS, DeGitX should support distributed storage for any git repository. We need storage replicas to support a large number of read requests on one git repository. 	
-Strong Write consistency Git Management System such as GitLab or GitHub interact with a git repository using various commands such as create, delete, update a branch/tag, create, update a merge request, migrate its position. DeGitX must support strong write consistency for multiple replicas of a repository. Consensus could be implemented using Raft or Paxos algorithm.			
-Control interfaces (API) for replicas most git repositories are accessed by a small team from one geographical region so there is no need to manage a storage replica in a different region. Many git repositories are not active so there is no need to create storage replicas. We suggest that by default a new repository is created without any replica. Degitx should provide control interfaces to support the administrator create/update/delete storage replicas for a git repositories in any geographical region supported in the system.
-Route git clients to usable active replicas DeGitX should provide a proxy the client sends read requests to one of the active replicas that has the newest content at that moment. So degitx need to keep metadata of all the replicas especially if the git content is newest of not. (Don’t need to worry about it) 
-Git Garbage Collection if git repository has too many unused objects or packages, git operations will need more IOPS and take longer time. DeGitX shall have provide a garbage collection to detect the status of git repositories and delete these unused repositories.
+* **Strong Write consistency Git Management System** such as GitLab or GitHub interact with a git repository using various commands such as create, delete, update a branch/tag, create, update a merge request, migrate its position. DeGitX must support strong write consistency for multiple replicas of a repository. Consensus could be implemented using Raft or Paxos algorithm.			
+* **Control interfaces (API) for replicas** most git repositories are accessed by a small team from one geographical region so there is no need to manage a storage replica in a different region. Many git repositories are not active so there is no need to create storage replicas. We suggest that by default a new repository is created without any replica. Degitx should provide control interfaces to support the administrator create/update/delete storage replicas for a git repositories in any geographical region supported in the system.
+* **Route git clients to usable active replicas** DeGitX should provide a proxy the client sends read requests to one of the active replicas that has the newest content at that moment. So degitx need to keep metadata of all the replicas especially if the git content is newest of not. (Don’t need to worry about it) 
+* **Git Garbage Collection** if git repository has too many unused objects or packages, git operations will need more IOPS and take longer time. DeGitX shall have provide a garbage collection to detect the status of git repositories and delete these unused repositories.
+
+# Collect Performance Data and Reporting / Support Metrics Interface
+DeGitX shall collect metrics from the repositories and git operation information.	
+* **disk space usage** administrator can do jobs such as adding new disks, migrating repositories from one disk to another according to the disk space usage.
+* **disk read and write speed** degitx should continuously detect the read and write speed of disks. One is to detect faulty disks. The other is to perform manual intervention to optimize storage content if the read and write speed is affected by IOPS.	
+* **git operations** falling on a specific disk degitx should continuously de- tect the git operations falling on a specific disk, if a disk always undertake more git fetchs on average than other disks, then the administrator may consider adding replicas for some repositories on it.
+* **time consumed by git operation** the time consumed by the operation can reflect problems such as the need to do git gc or the repository is too large.
+* **request numbers for each git repository** The more active a repository is, the more needs for storage replicas. 
