@@ -40,3 +40,9 @@ DeGitX shall collect metrics from the repositories and git operation information
 * **Maintainability** Node administrator can change the storage, and perform data migration from one storage to another. Repository administrators are able to add or delete nodes for new regions and get all nodes status for the repository. 
 * **Audibility** Node doesn’t perform access control operations, but logs all requests with identity and performed operation. 
 * **Analytics** Node collects statistics for each repository and usage metrics, such as push and pull operations, etc. The system keeps the whole statistics about nodes, e.g. how many nodes contains each repository, the state of nodes.
+* Exception Handling vs Monitoring & Logging: collect the data related to the following signals: 
+  *Latency of success and failed requests
+  *Traffic: http request per second, network I/O rate
+  *Errors: http 500, error messages from application logs
+  *Saturation: memory usage, I/O, CPU and Storage 
+
