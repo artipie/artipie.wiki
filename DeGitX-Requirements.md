@@ -24,10 +24,19 @@ Because of the bottleneck of disk IOPS, DeGitX should support distributed storag
 * **Route git clients to usable active replicas** DeGitX should provide a proxy the client sends read requests to one of the active replicas that has the newest content at that moment. So degitx need to keep metadata of all the replicas especially if the git content is newest of not. (Don’t need to worry about it) 
 * **Git Garbage Collection** if git repository has too many unused objects or packages, git operations will need more IOPS and take longer time. DeGitX shall have provide a garbage collection to detect the status of git repositories and delete these unused repositories.
 
-# Collect Performance Data and Reporting / Support Metrics Interface
+## Collect Performance Data and Reporting / Support Metrics Interface
 DeGitX shall collect metrics from the repositories and git operation information.	
 * **disk space usage** administrator can do jobs such as adding new disks, migrating repositories from one disk to another according to the disk space usage.
 * **disk read and write speed** degitx should continuously detect the read and write speed of disks. One is to detect faulty disks. The other is to perform manual intervention to optimize storage content if the read and write speed is affected by IOPS.	
 * **git operations** falling on a specific disk degitx should continuously de- tect the git operations falling on a specific disk, if a disk always undertake more git fetchs on average than other disks, then the administrator may consider adding replicas for some repositories on it.
 * **time consumed by git operation** the time consumed by the operation can reflect problems such as the need to do git gc or the repository is too large.
 * **request numbers for each git repository** The more active a repository is, the more needs for storage replicas. 
+
+# Non-functional Requirements 
+* **Read scalability** The solution should scale out the read capacity of a system, each region should be able to access the repository using most available replica nodes. 
+* **Strong consistency** All? (TODO: discuss, maybe not all but the majority of replicas) active replica repositories should be synchronized on updates in any node with immediate consistency. Durability 
+* **Durability**: The system must have enough replicas to recover itself in case of corruption. Corrupted repository could be responsible for recovering itself using replica nodes. 
+* Self management (rename?) Self service, or automatic operation.  Each node performs cleanup when needed (git gc) and may remove replicas from storage on read inactivity. A node should be able to find and synchronize new repositories on read, after that it should be up to date on new updates. 
+* **Maintainability** Node administrator can change the storage, and perform data migration from one storage to another. Repository administrators are able to add or delete nodes for new regions and get all nodes status for the repository. 
+* **Audibility** Node doesn’t perform access control operations, but logs all requests with identity and performed operation. 
+* **Analytics** Node collects statistics for each repository and usage metrics, such as push and pull operations, etc. The system keeps the whole statistics about nodes, e.g. how many nodes contains each repository, the state of nodes.
