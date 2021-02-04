@@ -13,7 +13,7 @@ To be done:
      - [x] Metadata generator
      - [x] [CLI tool](https://github.com/artipie/rpm-adapter/issues/68)
      - [x] [Download API](https://github.com/artipie/rpm-adapter/issues/121)
-     - [ ] [Upload API](https://github.com/artipie/rpm-adapter/issues/162)
+     - [x] [Upload API](https://github.com/artipie/rpm-adapter/issues/162)
      - [ ] Delete API
    - [ ] NPM
      - [x] Metadata generator
@@ -23,17 +23,17 @@ To be done:
    - [ ] Docker
      - [x] Manifest resolution
      - [x] PULL API
-     - [ ] PUSH API
+     - [x] PUSH API
    - [ ] NPM-proxy
      - [x] Download API
      - [x] Caching
    - [ ] Go-proxy
      - [x] Download API
-     - [ ] Upload API
+     - [x] Upload API
    - [ ] Files
      - [x] Download API
      - [x] Upload API
-     - [ ] [Delete API](https://github.com/artipie/files-adapter/issues/15)
+     - [x] [Delete API](https://github.com/artipie/files-adapter/issues/15)
    - [ ] [Gem](https://github.com/artipie/gem-adapter/issues/3)
      - [x] Metadata indexer
      - [x] Download API
@@ -44,7 +44,14 @@ To be done:
    - [ ] PHP-composer
      - [ ] Download API
      - [ ] Upload API
-    - [ ] PyPi
+   - [x] PyPi
+     - [x] Upload
+     - [x] Download 
+   - [x] Debian-adapter
+     - [x] Install 
+     - [x] Upload API
+     - [ ] Full index support
+     - [ ] GPG support
     - [ ] Helm
   - [ ] Artipie server
     - [x] Repositories configuration parsing
@@ -65,14 +72,14 @@ To be done:
     - [ ] Repository support
       - [x] Files
       - [x] NPM
-      - [ ] RPM
+      - [x] RPM
       - [x] Maven
-      - [ ] Docker
+      - [x] Docker
       - [X] NPM-proxy
-      - [ ] NuGet
-      - [ ] PHP
-      - [ ] Gem
-      - [ ] Go-proxy
+      - [x] NuGet
+      - [x] PHP
+      - [x] Gem
+      - [x] Go-proxy
     - [x] Identity provider
     - [x] Base authorization support for repositories
   - [x] Central application
