@@ -10,7 +10,7 @@ You have three options for working with Artipie:
  and deploy artifacts there
  - Create self-hosted installation - you can run Artipie Docker image
  in private network or install k8s [Helm chart](https://github.com/artipie/helm-charts)
- with Artipie or [build it from sources and start with Java](https://github.com/artipie/artipie/wiki/Build-from-sources).
+ with Artipie
  - As a developer - you can use Artipie components to work with artifact repositories
  from code or even build your own artifact manager. Using these component you can
  parse different metadata types, update index files, etc. All components are

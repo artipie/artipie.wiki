@@ -1,6 +1,3 @@
-## Naming Convention
-
-Artipie repositories may contain some system files. The names of these files have a special format that implies that the name begins with an underscore (e. g. `_storages.yml`, `_pemissions.yml`). So, the name of repository can't start with an underscore. Examples of valid names of repositories: `name.yaml`, `my-name.yml` and `valid-repo1.yaml`. Also, it is worth noticing that names with both extensions (e.g. `.yaml` and `.yml`) can be parsed. It is essential to avoid names of repositories with similar prefixes but different extensions (e.g. `forbidden.yaml`, `forbidden.yml`) to eliminate ambiguity.
 
 ## File
 
