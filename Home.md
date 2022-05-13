@@ -36,3 +36,5 @@ Example configuration folder contains several yaml files:
 - `_credentials.yaml` - this is the file with existing users and user's info, detailed description can be found [here](https://github.com/artipie/artipie#multitenancy)
 - `_storages.yaml` - storage aliases configuration, check [this](https://github.com/artipie/artipie/wiki/Configuration-Storage#aliases) page
 - several yamls files with different storages' configuration. Detailed description for every supported repository type can be found [here](https://github.com/artipie/artipie/tree/master/examples). 
+
+To add or update any repository, you can simply modify or create repositories configuration yamls.
